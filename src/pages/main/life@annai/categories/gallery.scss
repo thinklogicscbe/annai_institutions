@@ -1,0 +1,36 @@
+.gallery-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  padding: 10px;
+
+  .image-wrapper {
+    position: relative;
+    cursor: pointer;
+
+    img {
+      width: 200px;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    }
+
+    &:hover img {
+      transform: scale(1.05);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    &:nth-child(n+4) img {
+      animation: leftMove 1s infinite alternate;
+    }
+  }
+
+  @keyframes leftMove {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-10px);
+    }
+  }
+}

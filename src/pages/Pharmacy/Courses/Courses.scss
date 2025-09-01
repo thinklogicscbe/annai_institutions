@@ -1,0 +1,141 @@
+.programs-container-pharmacy {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  .program-header {
+    text-align: center;
+    padding: 20px 0;
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      background-color: #3eb714;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      border-radius: 5px;
+    }
+
+    .regular,
+    .lateral {
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .separator {
+      color: #ccc; /* Color for the separator */
+    }
+  }
+
+  .program-details {
+    .main-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr 0.5fr; /* Modified to have two columns of equal width and one column of half the width of the other two */
+      gap: 20px;
+      justify-content: center; /* Center the cards horizontally */
+
+      .card {
+        gap: 30px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+
+        .eligibility-regular {
+          background-color: #e6f7ff; /* Light blue background for regular entry */
+          padding: 20px;
+          border-radius: 8px;
+          margin-bottom: 20px; /* Add margin between regular and lateral entry sections */
+        }
+      
+        .eligibility-lateral {
+          background-color: #ffe6e6; /* Light red background for lateral entry */
+          padding: 20px;
+          border-radius: 8px;
+          margin-bottom: 20px; /* Add margin between regular and lateral entry sections */
+        }
+
+        &:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+          font-weight: bold;
+          font-size: 2rem;
+          color: #3eb714;
+          margin-bottom: 10px;
+          text-align: center;
+        }
+
+        p {
+          font-size: 1.6rem;
+          line-height: 1.6;
+          color: #333;
+          list-style-type: none; /* Remove default bullet points */
+          text-align: justify;
+
+          ul {
+            list-style: none;
+            padding: 0;
+            margin-left: 20px;
+
+            li {
+              margin-bottom: 5px;
+
+              &:before {
+                content: "\2713"; /* Unicode for checkmark symbol */
+                color: #3eb714;
+                font-size: 1.2em;
+                margin-right: 5px;
+              }
+            }
+          }
+        }
+      }
+
+      .large-card {
+        grid-column: span 3; /* Make the first card span all three columns */
+      }
+
+      .half-card {
+        gap: 10px;
+        grid-column: span 1; /* Make the third card span one column */
+        width: 400px; /* Set the width of the card */
+        margin-left: calc(65% - 150px); /* Subtract half the width of the card from the left margin to center it horizontally */
+        p {
+          font-size: 1.4rem;
+          line-height: 1.4;
+        }
+      }
+      
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .program-details .main-container {
+      // grid-template-columns: 1fr; /* Change to single column layout on smaller screens */
+      display: block;
+      padding: 0%;
+      
+      .card {
+        width: auto; /* Reset card width */
+      }
+      .half-card {
+        gap: 10px;
+        grid-column: span 3; /* Make the third card span all three columns on smaller screens */
+        width: auto; /* Reset width to auto */
+        margin-left: 0; /* Remove left margin to center the card */
+        margin-top: 20px; /* Add top margin to separate the cards */
+      }
+
+    }
+  }
+}
