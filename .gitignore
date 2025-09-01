@@ -111,3 +111,36 @@ temp/
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Large files that exceed GitHub's 100MB limit
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tar
+
+# Large video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Large image files
+*.psd
+*.ai
+*.eps
+*.tiff
+*.bmp
+
+# Large audio files
+*.wav
+*.flac
+*.aiff
+
+# Archive and backup files
+*.backup
+*.bak
+*.old
